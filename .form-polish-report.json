@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Anfragen-Erfassung": {
+      "placeholders_set": 9,
+      "defaults_keys": ["eingangsdatum", "faelligkeitsdatum", "status", "prioritaet"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten und Workflow-Meta (Kategorie, Priorität, Status, Termine). Keine Geldberechnung, keine applookup-Ketten mit Preisen. Dauer-Berechnung (Tage bis Fälligkeit) ist optional/schwach motiviert — weglassen, um Form schlanker zu halten."
+    }
+  }
+}

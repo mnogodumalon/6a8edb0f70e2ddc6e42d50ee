@@ -1,0 +1,13 @@
+{
+  "AnfragenErfassungDialog.tsx": {
+    "betreff": "z. B. Kostenvoranschlag anfordern",
+    "abteilung": "z. B. Verkauf, Logistik",
+    "kategorie": "Welche Art von Anfrage?",
+    "prioritaet": "Wie dringend ist es?",
+    "zustaendige_person": "z. B. Hr. Müller",
+    "status": "Wähle einen Status",
+    "eingangsdatum": "Wann eingegangen?",
+    "faelligkeitsdatum": "Wann muss es fertig sein?",
+    "bemerkungen": "Besonderheiten, offene Punkte, Kundenwünsche..."
+  }
+}

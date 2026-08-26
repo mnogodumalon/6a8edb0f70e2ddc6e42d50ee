@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "en": {
+      "Alle Anfragen des Innendienstes an einem Ort — nach Status, Priorität und Fälligkeit.": "All internal service requests in one place — by status, priority, and due date.",
+      "Anfragen nach Kategorie": "Requests by Category",
+      "Anfragen-Cockpit": "Requests Cockpit",
+      "Dringend": "Urgent",
+      "Erste Anfrage erfassen": "Create First Request",
+      "Gesamt offen": "Total Open",
+      "In Arbeit": "In Progress",
+      "In Arbeit setzen": "Set to In Progress",
+      "Keine dringenden Anfragen — alles im Zeitplan.": "No urgent requests — everything on schedule.",
+      "Neu": "New",
+      "Neue Anfrage": "New Request",
+      "Noch keine Anfragen erfasst — fang gleich an!": "No requests recorded yet — get started now!",
+      "Noch keine Anfragen — erfasse die erste!": "No requests yet — create the first one!",
+      "Ohne Betreff": "No Subject",
+      "Weiter: {0}": "Next: {0}",
+      "{0} Anfragen in Bearbeitung, {1} neu.": "{0} requests in progress, {1} new.",
+      "{0} dringende Anfragen warten auf Bearbeitung.": "{0} urgent requests are awaiting processing.",
+      "{0} neue Anfragen heute eingegangen.": "{0} new requests received today.",
+      "{0} – Fälligkeit überschritten.": "{0} – Due date exceeded.",
+      "{0} – {1} überfällige Anfragen.": "{0} – {1} overdue requests.",
+      "Überfällig": "Overdue"
+    }
+  },
+  "v": 1
+}
